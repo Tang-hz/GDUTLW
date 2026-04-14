@@ -1,0 +1,3 @@
+interface:
+  display_name: "GDUT Thesis Formatter"
+  short_description: "按照广工本科毕业论文手册检查与调整格式"
